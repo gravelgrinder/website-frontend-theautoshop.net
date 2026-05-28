@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+	<urlset
+		xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+			http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+	<!-- This is the sitemap for the free demo version. This is NOT a list of all pages that the paid version includes. The paid version has a larger sitemap. -->
+		
+		<url>
+			<loc>http://theautoshop.net</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/Diagnostics.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/AutoServices.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/TruckServices.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/TrailerServices.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/Performance.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/Links.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/cars.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/GarageSale.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/index_htm.html</loc>
+		</url>
+		<url>
+			<loc>http://theautoshop.net/VortecMPFI.html</loc>
+		</url>
+	</urlset>
